@@ -6,8 +6,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 object PopCornColors {
-    val Background = Color(0xFFECF0F1)
-    val Surface = Color(0xFF34495E)
+    val Background = Color.Black
+    val Surface = Color(0xFF2D3436)
     val Accent = Color(0xFFD35400)
     val OnSurface = Color.White
 }
@@ -19,7 +19,7 @@ fun PopCornTheme(content: @Composable () -> Unit) {
         surface = PopCornColors.Surface,
         primary = PopCornColors.Accent,
         onPrimary = Color.White,
-        onBackground = Color(0xFF2C3E50),
+        onBackground = Color.White,
         onSurface = PopCornColors.OnSurface
     )
     MaterialTheme(colorScheme = colors, content = content)

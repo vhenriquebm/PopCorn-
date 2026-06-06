@@ -1,0 +1,12 @@
+TEAM_ID=
+
+PRODUCT_NAME=PopCorn
+PRODUCT_BUNDLE_IDENTIFIER=com.example.popcorn.PopCorn$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
+
+// Inclui o arquivo local (gitignored) que define TMDB_API_KEY.
+// Se ele não existir, o build segue, mas a chave fica vazia (401 em runtime).
+// Crie iosApp/Configuration/Config.local.xcconfig a partir do .example.
+#include? "Config.local.xcconfig"

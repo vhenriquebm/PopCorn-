@@ -1,0 +1,3 @@
+// Template para o arquivo local. Copie como Config.local.xcconfig e preencha.
+// Não inclua valor real aqui.
+TMDB_API_KEY=

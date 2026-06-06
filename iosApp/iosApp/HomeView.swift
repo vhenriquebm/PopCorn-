@@ -72,18 +72,27 @@ private struct MovieSections: View {
 private struct HomeHeader: View {
     var body: some View {
         HStack {
-            Text("POPCORN")
-                .font(.system(size: 24, weight: .black, design: .rounded))
-                .tracking(1.4)
-                .foregroundColor(PopCornColors.accent)
+            HStack(spacing: 8) {
+                Text("POPCORN")
+                    .font(.system(size: 24, weight: .black, design: .rounded))
+                    .tracking(1.4)
+
+                Image(systemName: "movieclapper")
+                    .font(.system(size: 22, weight: .bold))
+            }
+            .foregroundColor(PopCornColors.accent)
 
             Spacer()
 
-            Image(systemName: "magnifyingglass")
-                .font(.system(size: 18, weight: .semibold))
-                .foregroundColor(.white)
-                .frame(width: 40, height: 40)
-                .background(.white.opacity(0.08), in: Circle())
+            Image(systemName: "person.fill")
+                .font(.system(size: 18, weight: .medium))
+                .foregroundColor(.white.opacity(0.85))
+                .frame(width: 38, height: 38)
+                .background(PopCornColors.surface, in: Circle())
+                .overlay {
+                    Circle()
+                        .stroke(.white.opacity(0.15), lineWidth: 1)
+                }
         }
         .padding(.horizontal, 16)
         .padding(.top, 12)
